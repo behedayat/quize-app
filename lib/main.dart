@@ -84,7 +84,7 @@ class _QuizPageState extends State<QuizPage> {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                // Close button
+
                 Align(
                   alignment: Alignment.topRight,
                   child: GestureDetector(
@@ -93,7 +93,7 @@ class _QuizPageState extends State<QuizPage> {
                   ),
                 ),
 
-                // Check icon
+
                 Container(
                   padding: EdgeInsets.all(12),
                   decoration: BoxDecoration(
@@ -109,7 +109,7 @@ class _QuizPageState extends State<QuizPage> {
 
                 SizedBox(height: 15),
 
-                // Title
+
                 Text(
                   'Congratulations!',
                   style: TextStyle(
@@ -120,7 +120,7 @@ class _QuizPageState extends State<QuizPage> {
 
                 SizedBox(height: 8),
 
-                // Score text
+
                 Text(
                   'Your score is $score/$total',
                   style: TextStyle(fontSize: 16, color: Colors.grey[700]),
@@ -128,7 +128,6 @@ class _QuizPageState extends State<QuizPage> {
 
                 SizedBox(height: 20),
 
-                // Restart button
                 SizedBox(
                   width: double.infinity,
                   child: ElevatedButton(
